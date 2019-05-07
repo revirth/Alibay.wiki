@@ -4,9 +4,8 @@ Welcome to the Alibay wiki!
 
 ## Mock
 ```bash
-cd mock
 npm i -g json-server
-npm i
+cd mock
 json-server --watch db.json
 ```
 
