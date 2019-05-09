@@ -1,6 +1,13 @@
 Welcome to the Alibay wiki!
 
+## Database
+- mLab https://mlab.com/
 
+## Payment
+#### Stripe
+- Test Card Numbers
+  https://stripe.com/docs/testing#cards
+- Stripe Elements in React https://stripe.com/docs/recipes/elements-react
 
 ## Mock
 ```bash
